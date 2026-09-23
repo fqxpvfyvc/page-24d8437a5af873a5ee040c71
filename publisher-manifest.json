@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "e3c20e69eefb75c0e7fd7045",
+  "owner": "fqxpvfyvc",
+  "repo": "page-24d8437a5af873a5ee040c71",
+  "title": "durgan",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "24d8437a5af873a5ee040c71",
+      "a": "durgan",
+      "b": "稳定全球clash加速器",
+      "entity": "durgan",
+      "brand": "durgan",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "9ae19e7b7b02f19ad7d86ea370daac4e695e5d4753a68df75e1080ac5924932a",
+      "content": {
+        "primary_entity": "durgan",
+        "keyword1": "durgan",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_DESCRIPTION": "，durgan 专注为全球用户提供 Clash 订阅服务，覆盖基础版、旗舰版与团队版三档套餐，分别对应轻量浏览、多设备高频使用和小团队协作场景。基础版每月 100GB 流量支持 3 台设备，旗舰版每月 300GB 流量支持 5 台设备并搭载 IPLC 专线，团队版每月 1000GB 流量支持 20 台设备。用户可依据设备数量、流量消耗和流媒体解锁需求选择套餐，订阅后按客户端文档导入配置即可开始使用。",
+          "AI_HERO_SUBTITLE": "三档套餐灵活选，轻松接入全球节点",
+          "AI_HERO_INTRO": "durgan 提供按月与按年两种付费周期，套餐按流量和在线设备数区分，从个人轻量使用到团队多设备协作均有对应方案。订阅配置在主流 Clash 客户端导入后即可管理节点，年付方案价格更优惠，适合长期稳定使用的用户。",
+          "AI_VISUAL_TITLE": "durgan 订阅套餐一览",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "年付方案价格更优惠",
+          "AI_HIGHLIGHT_3": "支持 IPLC 专线与流媒体解锁",
+          "AI_FEATURES_TITLE": "套餐与适用场景",
+          "AI_FEATURES_INTRO": "durgan 按流量额度与设备数量划分套餐，方便不同使用强度的用户快速匹配。",
+          "AI_FEATURE_TITLE_1": "按设备数选套餐",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台，覆盖个人到小型团队。",
+          "AI_FEATURE_TITLE_2": "按流量选周期",
+          "AI_FEATURE_TEXT_2": "月付适合短期体验，年付方案基础版 ¥150、旗舰版 ¥350、团队版 ¥850，适合长期使用。",
+          "AI_FEATURE_TITLE_3": "按需求选线路",
+          "AI_FEATURE_TEXT_3": "旗舰版搭载 IPLC 专线并支持全节点流媒体解锁，团队版提供 VIP 高带宽节点。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月适合轻量使用，旗舰版 ¥35/月适合多设备高频场景，团队版 ¥85/月适合小型团队协作，三档均提供年付优惠。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应客户端，导入 durgan 订阅链接即可使用节点。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_GUIDE_INTRO": "选择套餐、确认设备适配要求、按客户端文档导入订阅，三步完成配置。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "结合在线设备数、每月流量需求与流媒体或游戏加速要求，在基础版、旗舰版与团队版之间做出选择。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认所用设备系统与 Clash 客户端的版本要求，核对套餐支持的在线设备数量是否够用。",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_STEP_TEXT_3": "获取订阅链接后，按对应客户端文档的说明导入配置，即可在客户端内选择和使用节点。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选好套餐，即刻接入",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定 durgan 套餐，按客户端文档完成订阅导入即可开始使用。",
+          "AI_FAQ_TITLE": "常见问答",
+          "AI_FAQ_QUESTION_1": "durgan 套餐的流量用完后会怎样？",
+          "AI_FAQ_ANSWER_1": "月付套餐在当月流量耗尽后暂停加速服务，可升级档位或等待下月流量重置。年付用户可在周期内按套餐说明申请重置。",
+          "AI_FAQ_QUESTION_2": "支持同时在线的设备数量如何计算？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台设备同时在线。同一时间超出限制会连接失败。",
+          "AI_FAQ_QUESTION_3": "订阅链接可以导入哪些客户端？",
+          "AI_FAQ_ANSWER_3": "订阅链接可导入 Clash、Shadowrocket、v2rayN 等主流客户端，具体兼容情况请查阅对应客户端的订阅导入说明。",
+          "AI_FAQ_QUESTION_4": "旗舰版与团队版的线路有什么区别？",
+          "AI_FAQ_ANSWER_4": "旗舰版提供 IPLC 专线游戏加速优化，团队版在此基础上提供 VIP 专属高带宽节点，并支持企业定制路由。",
+          "AI_FAQ_QUESTION_5": "年付套餐比月付能节省多少？",
+          "AI_FAQ_ANSWER_5": "基础版年付 ¥150 相当于月均约 ¥12.5，旗舰版年付 ¥350 相当于月均约 ¥29.2，团队版年付 ¥850 相当于月均约 ¥70.8。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--expcloud-le7n539j.com",
+    "host": "xn--expcloud-le7n539j.com"
+  },
+  "file_hashes": {
+    "index.html": "8f18fb6120d708cf1c2650c552394d195e8675cf1aa45a4cefd9bcfd401c9d6f",
+    "sitemap.xml": "2a4b7928b128b23542b09f614b6fdd996dfdfde01390117bb6394a9c65269098",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "6bbcf2753f71f470df6c9f62ff72fcbb893522cc3a134ee3382981dac072edb9",
+    "robots.txt": "d118850a2bdf54eafab24ba91bee8d2003c1ece43154449cb1c35883d55d14bf",
+    "4a4b39cc80fe2afbd48dcad8d4b9f6d3.txt": "42b54460f67f4cb12e64e0918bc2d247c134809eea1b46194fd5e56d8611f726"
+  },
+  "revision": "48822d2fa20a2f20a985e7dc173ffe6629abe284b7fd42a3235765988c13a5d5"
+}
